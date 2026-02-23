@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menu_electronica"
+        android:title="@string/electronica" />
+    <item
+        android:id="@+id/menu_joyeria"
+        android:title="@string/joyeria" />
+    <item
+        android:id="@+id/menu_hombre"
+        android:title="@string/hombre" />
+    <item
+        android:id="@+id/menu_mujer"
+        android:title="@string/mujer" />
+
+</menu>

@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">ExamenPMDM</string>
+    <string name="europa">Europa\n</string>
+    <string name="america">America\n</string>
+    <string name="asia">Asia</string>
+    <string name="africa">Africa</string>
+    <string name="oceania"> Oceania </string>
+    <string name="pais">Pais\n</string>
+
+</resources>
