@@ -12,5 +12,5 @@ class PaisRepository {
         else -> RetrofitClient.apiService.getEurope()
     }
 
-    suspend fun getPaisDetalle(capital: Int) = RetrofitClient.apiService.getPaisDetalle(capital)
+    suspend fun getPaisDetalle(capital: String) = RetrofitClient.apiService.getPaisDetalle(capital)
 }

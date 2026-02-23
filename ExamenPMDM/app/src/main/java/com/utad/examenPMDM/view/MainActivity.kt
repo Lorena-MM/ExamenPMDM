@@ -41,24 +41,25 @@ class MainActivity : AppCompatActivity() {
 
     override fun onOptionsItemSelected(item: MenuItem): Boolean {
         return when (item.title) {
-            R.capital.menu_europa -> {
+            R.id.menu_europa -> {
                 viewModel.fetchPais("europa")
                 true
             }
-            R.capital.menu_america -> {
+
+            R.id.menu_america -> {
                 viewModel.fetchPais("america")
                 true
             }
-            R.capital.menu_asia -> {
+            R.id.menu_asia-> {
                 viewModel.fetchPais("asia")
                 true
             }
-            R.capital.menu_africa -> {
+            R.id.menu_africa -> {
                 viewModel.fetchPais("africa")
                 true
             }
 
-            R.capital.menu_oceania -> {
+            R.id.menu_oceania -> {
                 viewModel.fetchPais("oceania")
                 true
             }

@@ -1,16 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <menu xmlns:android="http://schemas.android.com/apk/res/android">
     <item
-        android:id="@+id/menu_electronica"
-        android:title="@string/electronica" />
+        android:id="@+id/menu_europa"
+        android:title="@string/europa" />
     <item
-        android:id="@+id/menu_joyeria"
-        android:title="@string/joyeria" />
+        android:id="@+id/menu_america"
+        android:title="@string/america" />
     <item
-        android:id="@+id/menu_hombre"
-        android:title="@string/hombre" />
+        android:id="@+id/menu_asia"
+        android:title="@string/asia" />
     <item
-        android:id="@+id/menu_mujer"
-        android:title="@string/mujer" />
+        android:id="@+id/menu_africa"
+        android:title="@string/africa" />
+    <item
+        android:id="@+id/menu_oceania"
+        android:title="@string/oceania" />
 
 </menu>

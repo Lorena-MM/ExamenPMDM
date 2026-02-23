@@ -25,7 +25,7 @@ class PaisDetalleActivity : AppCompatActivity() {
         viewModel.pais.observe(this) { pais ->
             binding.apply {
                 paisTextView.text = pais.capital
-                //flagsTextView.text = "{pais.flags}"
+                flagsTextView.text = "{pais.capital}"
                 descripcionTextView.text = pais.population
                 Glide.with(this@PaisDetalleActivity).load(pais.image).into(imagenImageView)
             }

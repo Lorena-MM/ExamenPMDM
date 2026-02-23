@@ -7,6 +7,7 @@ import androidx.recyclerview.widget.DiffUtil
 import androidx.recyclerview.widget.ListAdapter
 import androidx.recyclerview.widget.RecyclerView
 import com.bumptech.glide.Glide
+import com.utad.examenPMDM.databinding.PaisConcretoBinding
 import com.utad.examenPMDM.model.Pais
 import com.utad.examenPMDM.view.PaisDetalleActivity
 
@@ -24,12 +25,13 @@ class Adapter : ListAdapter<Pais, Adapter.PaisViewHolder>(PaisDiffCallback()) {
     class PaisViewHolder(private val binding: PaisConcretoBinding) : RecyclerView.ViewHolder(binding.root) {
         fun bind(pais: Pais) {
             binding.apply {
-                paisTextView.text = pais.title
-                Glide.with(root.context).load(pais.image).into(imagenImageView)
+                paisTextView.text = pais.poblacion
+                Glide.with(root.context).load(pais.bandera).into(imagenImageView)
+
 
                 root.setOnClickListener {
                     val intent = Intent(root.context, PaisDetalleActivity::class.java).apply {
-                        putExtra("PAIS_ID", pais.id)
+                        putExtra("PAIS_ID", pais.bandera)
                     }
                     root.context.startActivity(intent)
                 }
@@ -39,6 +41,6 @@ class Adapter : ListAdapter<Pais, Adapter.PaisViewHolder>(PaisDiffCallback()) {
 }
 
 class PaisDiffCallback : DiffUtil.ItemCallback<Pais>() {
-    override fun areItemsTheSame(oldItem: Pais, newItem: Pais) = oldItem.id == newItem.id
+    override fun areItemsTheSame(oldItem: Pais, newItem: Pais) = oldItem.capital == newItem.capital
     override fun areContentsTheSame(oldItem: Pais, newItem: Pais) = oldItem == newItem
 }
